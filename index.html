@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>V71 Sound Lab | Roland V-Drums Tuning Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+    <header class="hero">
+      <nav class="top-nav">
+        <p class="brand">V71 Sound Lab</p>
+        <a href="#tweaker" class="nav-button">Start Tweaking</a>
+      </nav>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">Roland V-Drums V71 Module</p>
+        <h1>Build your ideal kit sound in minutes, not menus.</h1>
+        <p class="hero-copy">
+          Learn what each section of the V71 does, then dial in practical settings for your style,
+          room, and output system.
+        </p>
+        <div class="hero-actions">
+          <a class="cta primary" href="#tweaker">Open Sound Tweaker</a>
+          <a class="cta ghost" href="#signal-flow">See Signal Flow</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="signal-flow" class="panel reveal">
+        <h2>Understand the V71 Signal Flow</h2>
+        <div class="flow-grid">
+          <article>
+            <h3>1. Kit + Instrument Layer</h3>
+            <p>
+              Choose a base kit and tweak per-pad instruments before touching global processing.
+              Get your shells and cymbals right first.
+            </p>
+          </article>
+          <article>
+            <h3>2. Per-Instrument Shape</h3>
+            <p>
+              Tune attack, sustain, and tone for each drum voice. Tighten kicks, open snares, and
+              balance tom decay to your playing style.
+            </p>
+          </article>
+          <article>
+            <h3>3. Kit FX + Ambience</h3>
+            <p>
+              Add space and glue. Keep ambience subtle for live work and richer for headphones and
+              solo practice.
+            </p>
+          </article>
+          <article>
+            <h3>4. Master EQ + Compressor</h3>
+            <p>
+              Finish the mix at output stage. Shape low-end, tame harsh highs, and control dynamic
+              spikes without killing feel.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tweaker" class="panel tweaker reveal">
+        <h2>Interactive V71 Tweaker</h2>
+        <p class="section-copy">
+          Set your context, then apply the suggested values directly in your module as a starting
+          point.
+        </p>
+
+        <div class="controls-grid">
+          <label>
+            Musical Style
+            <select id="genre">
+              <option value="rock">Rock / Pop</option>
+              <option value="metal">Metal</option>
+              <option value="jazz">Jazz / Fusion</option>
+              <option value="gospel">Gospel / R&B</option>
+              <option value="electronic">Electronic / Hybrid</option>
+            </select>
+          </label>
+
+          <label>
+            Room Character
+            <select id="room">
+              <option value="small">Small / Dry Room</option>
+              <option value="medium">Medium Room</option>
+              <option value="boomy">Boomy Room</option>
+              <option value="bright">Bright / Reflective Room</option>
+            </select>
+          </label>
+
+          <label>
+            Output Target
+            <select id="output">
+              <option value="headphones">Headphones</option>
+              <option value="pa">Live PA</option>
+              <option value="studio">Audio Interface / Studio</option>
+              <option value="monitor">Drum Monitor / Amp</option>
+            </select>
+          </label>
+
+          <label>
+            Playing Intensity
+            <input id="intensity" type="range" min="1" max="10" value="6" />
+            <span id="intensity-value">6</span>
+          </label>
+        </div>
+
+        <button id="generate" class="cta primary">Generate Recommended Settings</button>
+
+        <div id="results" class="results" aria-live="polite">
+          <p class="placeholder">Your tailored V71 starting point appears here.</p>
+        </div>
+      </section>
+
+      <section class="panel reveal">
+        <h2>Fast Fixes for Common Problems</h2>
+        <div class="tips-grid">
+          <article>
+            <h3>Kick feels muddy</h3>
+            <p>Lower low EQ slightly, shorten kick decay, and reduce room ambience by 5-10%.</p>
+          </article>
+          <article>
+            <h3>Snare too sharp</h3>
+            <p>Trim upper-mid EQ, ease transient attack, and add a touch of compressor sustain.</p>
+          </article>
+          <article>
+            <h3>Cymbals dominate mix</h3>
+            <p>Reduce cymbal instrument level first, then gently roll off top-end in master EQ.</p>
+          </article>
+          <article>
+            <h3>Dynamics feel flat</h3>
+            <p>Lower compressor ratio and verify pad sensitivity/velocity curve matches your hands.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built for drummers learning the Roland V-Drums V71 workflow.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
